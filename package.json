@@ -20,11 +20,11 @@
     "miuix-vue": "^0.1.1",
     "motion-v": "^2.8.0",
     "subsetted-fonts": "1.0.5",
-    "vue": "^3.5.44",
+    "vue": "^3.5.46",
     "vue-codemirror": "^6.1.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.0.11",
     "sass-embedded": "^1.105.2",
     "vite": "^8.3.4"
   }
